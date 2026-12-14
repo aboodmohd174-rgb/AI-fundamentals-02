@@ -1,0 +1,36 @@
+1. SPENDING BY CATEGORY
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|-----------|--------------|--------------|------------|-------|
+| Housing & Utilities | €2,285.40 | €2,292.10 | €2,333.50 | €6,911.00 |
+| Food | €756.95 | €847.60 | €760.60 | €2,365.15 |
+| Transport | €218.40 | €262.80 | €218.40 | €699.60 |
+| Subscriptions & Telecom | €165.97 | €165.97 | €198.96 | €530.90 |
+| Leisure & Family | €69.80 | €342.90 | €103.00 | €515.70 |
+| Total | €3,496.52 | €3,911.37 | €3,614.46 | €11,022.35 |
+
+2. ANOMALIES
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------|---------|
+| Day 12 (every month: 3m ago, 2m ago, last month) | DD STREAMGALAXY | -12.99 (plus -15.99 on day 12 last month) | Duplicate recurring direct debit of €12.99 every month on the same day, plus an extra €15.99 StreamGalaxy charge last month (suggesting a double billing/account or a price/tier mismatch). |
+| Day 14 (2 months ago) | CARD HYPERION SUPERMARKET | -132.40 | Exact duplicate supermarket card charge of €132.40 on the same day (likely a double swipe/terminal error). |
+| Days 7 & 8 (every month) | DD VOGON INSURANCE HOME & DD TOWEL INSURANCE HOME CONTENTS | -42.00 & -38.00 | Two separate home/contents insurance direct debits every month (€80.00/month combined), indicating overlapping coverage that should be audited. |
+| Day 27 (2 months ago) | CARD FUEL ORBITAL STATION 7 | -112.80 | noticeably higher fuel spend (€112.80 vs. €68.40 in both 3 months ago and last month—a €44.40 spike). |
+
+3. SAVINGS
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|----------------------|
+| Eliminate duplicate StreamGalaxy direct debit | €12.99/month × 12 months | €155.88 |
+| Cancel Light City gym membership (Zaphod Fitness Club Light City) upon relocation | €45.00/month × 12 months | €540.00 |
+| Consolidate overlapping home insurance (drop one policy, e.g., Vogon Insurance Home) | €42.00/month × 12 months | €504.00 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item | Monthly amount (€) | Comment |
+|-----------|--------------------|---------|
+| Rent | 1,650 | New Magrathea rent including charges (down from €2,050/month in Light City). |
+| Electricity | 95.37 | 3-month average electricity spend (€95.40, €102.10, €88.60); Light City parking (€60) dropped. |
+| Insurance (home & spacecar) | 92.00 | Kept one home/contents policy (€38.00) + Towel Spacecar insurance (€54.00) after dropping duplicate cover. |
+| Food | 788.38 | 3-month average across groceries, market, canteen, and dining (€2,365.15 / 3). |
+| Spacecar fuel | 83.20 | 3-month average fuel spend (€249.60 / 3); Light City transport pass x2 (€96/month) dropped. |
+| Telecom | 85.00 | Subetha Telecom broadband (€35.00) + mobile plans x2 (€50.00). |
+| Subscriptions & family leisure | 224.87 | Single StreamGalaxy (€12.99) + Babel Music Family (€9.99) + Galactic Prime (€29.99) + 3-mo leisure/family avg (€171.90); Zaphod Fitness Light City (€45) dropped. |
+| Total | 3,018.82 | Leaves ~€2,981.18/month headroom against €6,000.00 joint income toward moving costs and savings. |

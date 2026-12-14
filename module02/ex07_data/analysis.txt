@@ -1,0 +1,26 @@
+CLEANING DONE
+- Duplicates removed: 7 duplicate records removed (IDs 1039, 1062, 1063, 1064, 1065, 1066, 1067 removed; kept 1068 with contact email, 1040, 1028, 1056, 1045, 1016, 1008 respectively). Note: House Stellar (1001 on Betelgeuse V and 1061 on Han Wavel) were both kept as distinct planetary branches with different contacts, dates, and revenues.
+- Client names trimmed and case-standardized: Removed leading/trailing whitespace (e.g., " Studio of the North ", "Lights Celestial ") and converted ALL-CAPS entries ("LIGHTS ORION", "BOUTIQUE STELLAR") to Title Case.
+- Dates standardized to YYYY-MM-DD (Galactic Calendar): Converted DD.MM.YY (e.g., 12.10.17 -> 7417-10-12), DD/MM/YYYY (e.g., 19/05/7418 -> 7418-05-19), and written dates (e.g., "November 04, 7417" -> 7417-11-04) into YYYY-MM-DD.
+- Revenue amounts cleaned: Stripped "EUR", "€", and thousand-separator spaces, converted European decimal commas to periods, and filled missing 7418 revenue cells for pre-7418 last orders with 0.
+- Statuses standardized to "active" or "inactive": Mapped ACTIVE, Active, actif, and yes to "active"; mapped INACTIVE, Inactive, inactif, and no to "inactive".
+- Planet names standardized into 6 canonical names: Betelgeuse V (from Bételgeuse V, betelgeuse 5, BETELGEUSE V), Ursa Minor Beta (from Ursa Minor β, UMB, ursa minor beta), Magrathea (from MAGRATHEA, magrathéa), Santraginus V (from santraginus v, Santraginus 5), Vogsphere (from vogsphere, Vogsphère), and Han Wavel (from han wavel, Han-Wavel).
+
+ACTIVE CLIENTS TO FOLLOW UP
+| id | Client | Planet |
+|----|--------|--------|
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1003 | Studio Zenith | Betelgeuse V |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1002 | Space Zenith | Betelgeuse V |
+| 1023 | Counter Zenith | Ursa Minor Beta |
+| 1053 | Workshop Eclipse | Han Wavel |
+| 1054 | Boutique of the North | Han Wavel |
+| 1022 | Space Comet | Ursa Minor Beta |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1017 | Decor Nebula | Ursa Minor Beta |
+
+RECOMMENDATIONS FOR MAREK
+1. Prioritize win-back outreach on high-value inactive accounts in Magrathea and Han Wavel immediately after the move—specifically Decor Orion on our new home planet Magrathea (which alone represents nearly half of Magrathea's entire revenue last year) alongside Bazaar Pulsar and Counter Orion on Han Wavel, plus Bazaar Andromeda on Betelgeuse V.
+2. Protect and expand our top-tier revenue anchors on Santraginus V, Vogsphere, and Betelgeuse V (Decor Arcturus, Lights Orion, Lights Arcturus, Bazaar Eclipse, and Decor Zenith), as these top five accounts generate a massive share of total company turnover and need proactive account management and AUBE range previews to prevent churn during the headquarters transition.
+3. Launch a targeted reactivation campaign for the 10 dormant active clients that have placed zero orders since before the start of 7418—especially on Betelgeuse V (Gallery Arcturus, Studio Zenith, Space Zenith, Studio Celestial) and Ursa Minor Beta (Studio Quasar, Counter Zenith, Space Comet, Decor Nebula)—pairing AUBE catalog samples with updated contact enrichment for accounts missing email addresses.
